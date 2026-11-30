@@ -1,0 +1,123 @@
+# Bar Panineria Rocca
+
+> Bar e panineria a Palermo, Corso Calatafimi 1006/C, 90131. Panini, hamburger, piatti caldi, insalate, toast e piadine. Asporto e consegna con Just Eat e Deliveroo.
+
+## Informazioni
+- Indirizzo: Corso Calatafimi 1006/C, 90131 Palermo (PA)
+- Telefono: +39 091 668 5415
+- Orari bar: lunedì-sabato 05:00-17:00, domenica chiuso
+- Orari panineria: lunedì-sabato 12:00-15:00, domenica chiuso
+- Ordini online: Just Eat (https://www.justeat.it/restaurants-panineria-rocca-palermo/menu), Deliveroo (https://deliveroo.it/it/menu/palermo/zisa/panineria-rocca)
+- Instagram: https://www.instagram.com/barpanineriarocca/
+
+## Pagine
+- [Home](https://barpanineriarocca.it/): presentazione, orari, contatti, mappa
+- [Menù e prezzi](https://barpanineriarocca.it/menu.html): menù completo con prezzi
+- [Servizi](https://barpanineriarocca.it/servizi.html): biglietti AMAT, Gratta e Vinci, Lottomatica, ricariche telefoniche e PVR, pagamento bollettini
+- [Recensioni](https://barpanineriarocca.it/recensioni.html): recensioni Google e Just Eat
+
+## Menù
+### Panini Classici
+- Panelle: 2,50 €
+- Crocchè: 2,50 €
+- Panelle e Crocchè: 3,00 €
+- Topolino (würstel, prosciutto cotto, mozzarella): 3,50 €
+- Cartoccio (prosciutto cotto, mozzarella): 3,00 €
+- Hot Dog (würstel e salsa): 2,50 €
+- Caprese (pomodoro, mozzarella, olio, sale e pepe): 3,00 €
+- Patatino Semplice (patatine e salsa): 2,50 €
+- Patatino Completo (patatine, würstel e salsa): 3,50 €
+- Crudo (prosciutto crudo e mozzarella): 5,00 €
+- Primavera (prosciutto cotto, mozzarella, pomodoro, lattuga): 3,50 €
+- Bresaola (bresaola, grana e rucola): 5,00 €
+- Fesa (fesa di tacchino, limone, olio, sale e pepe): 3,50 €
+- Mortadella (mortadella e limone): 3,00 €
+- Fish (tonno, pomodoro, olio, sale e pepe): 4,00 €
+- Napoli (salame ed emmenthal): 3,00 €
+- Porchetta (porchetta grigliata e limone): 5,00 €
+- Chicken (pollo arrosto, pomodoro e maionese): 3,50 €
+- Spinacino (spinacino di pollo fritto, lattuga, sottilette e maionese): 4,00 €
+- Sasizza (salsiccia, cipolla, cheddar e BBQ): 5,00 €
+- Pollo Fritto (pollo fritto, patatine e salsa rosa): 5,00 €
+- Affumicato (salame piccante, anelli di cipolla, scamorza affumicata, funghi e BBQ): 5,00 €
+
+### Panini Speciali
+- Burger di Pollo (croccante hamburger di pollo, lattuga, pomodoro, cheddar e salsa hamburger): 6,50 €
+- Hamburger (carne bovina, cheddar, lattuga, pomodoro e salsa hamburger): 6,50 €
+- Hamburger Classico (carne bovina, cheddar, bacon croccante e salsa hamburger): 6,50 €
+- Cetty (carne bovina, cheddar, uovo fritto, bacon croccante e BBQ): 7,00 €
+- Pippo (carne bovina, salame piccante, emmenthal, anelli di cipolla e salsa dolce piccante): 7,00 €
+- Marco (carne bovina, cheddar, anelli di cipolla e salsa hamburger): 7,00 €
+- Laura (carne bovina, pomodoro, lattuga, patatine e salsa hamburger): 7,00 €
+- Daniele (carne bovina, doppia sottiletta, anelli di cipolla e salsa hamburger): 7,00 €
+- Burger Pork (hamburger di salsiccia, scamorza affumicata, lattuga, cipolla fritta e salsa BBQ): 8,00 €
+- Crazy Burger (carne bovina, emmenthal, porchetta arrostita, lattuga, anelli di cipolla e salsa BBQ): 8,00 €
+- Pistacchioso (carne bovina, scamorza affumicata, colata di pistacchio e mortadella): 9,00 €
+- Maxi Rocca (doppio hamburger di carne bovina, doppio cheddar, bacon croccante e salsa hamburger): 8,50 €
+- Maxi Marco (doppio hamburger di carne bovina, doppio cheddar, triplo bacon croccante, anelli di cipolla e salsa hamburger): 9,00 €
+
+### I Capricci
+- Patatine: 2,00 €
+- Patatine, Bacon Croccante e Cheddar: 6,00 €
+- Patatine, Bacon Croccante, Mozzarella e Crema di Pistacchio di Bronte: 8,00 €
+- Anelli di Cipolla (12 pezzi): 4,00 €
+- Alette di Pollo (6 pezzi): 4,00 €
+- Mozzarella Stick (6 pezzi): 4,00 €
+- Nuggets (6 pezzi): 4,00 €
+
+### Piatti Caldi
+- Piatto n°1 (patatine, anelli di cipolla, panelle e crocchè): 8,00 €
+- Piatto n°2 (alette di pollo, nuggets di pollo, mozzarella stick, patatine): 8,00 €
+- Piatto n°3 (salsiccia, hamburger, patatine, pane tostato): 10,00 €
+- Piatto n°4 (pollo arrosto, patatine, insalata di pomodoro e pane tostato): 10,00 €
+- Piatto n°5 (uovo fritto, bacon croccante e toast maxi prosciutto e sottiletta): 6,00 €
+
+### Le Insalate
+- Insalata n°1 (lattuga, mozzarella, pomodoro e mais): 5,00 €
+- Insalata n°2 (lattuga, mozzarella, pomodoro e tonno): 6,00 €
+- Insalata n°3 (lattuga, mozzarella, pomodoro e pollo arrosto): 7,00 €
+- Insalata n°4 (lattuga, mozzarella, pomodoro e fesa di tacchino): 7,00 €
+- Insalata n°5 (lattuga, pomodoro, mozzarella e bresaola): 8,00 €
+
+### Toast Maxi
+- Toast Classico: 3,00 €
+- Toast Crudo (prosciutto crudo e sottiletta): 5,00 €
+- Toast Speciale (petto di pollo arrosto, cheddar, lattuga e maionese): 5,00 €
+
+### Le Piadine
+- Piadina Classica (prosciutto cotto, pomodoro, lattuga e mozzarella): 4,00 €
+- Piadina Crudo (prosciutto crudo, mozzarella, olio, sale e pepe): 5,00 €
+- Piadina Bresaola (bresaola, scaglie di grana, rucola, olio e pepe): 5,00 €
+
+### Bibite
+- Acqua 50cl: 1,00 €
+- Acqua 1,5Lt: 1,50 €
+- Coca Cola 33cl: 2,00 €
+- Coca Cola 1,5Lt: 3,00 €
+- Fanta 33cl: 2,00 €
+- Sprite 33cl: 2,00 €
+- Chinotto 33cl: 2,00 €
+- Succhi di Frutta 20cl (vari gusti): 2,00 €
+- Schweppes Tonica/Limone 18cl: 2,00 €
+- Tè Pesca/Limone 50cl: 2,00 €
+- Red Bull 25cl: 3,00 €
+
+### Birre
+- Moretti 33cl: 1,50 €
+- Moretti 66cl: 2,50 €
+- Beck's 33cl: 1,50 €
+- Beck's 66cl: 2,50 €
+- Ceres Bionda 33cl: 2,50 €
+- Tennent's 33cl: 2,50 €
+- Corona 33cl: 3,00 €
+
+### Altro
+- Amaro: 5,00 €
+- Whisky: 5,00 €
+- Limoncello: 3,00 €
+- Caffè: 1,20 €
+
+### Vini
+- Giada Principe di Corleone, 75cl: 8,00 €
+- Calice di Vino Principe di Corleone: 3,00 €
+- Corvo Rosso 2018, 75cl: 8,00 €
